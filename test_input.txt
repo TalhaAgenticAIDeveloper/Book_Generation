@@ -1,0 +1,11 @@
+Write a short educational book about Python Basics for beginners.
+
+The book should have:
+- An introduction chapter about why Python is important
+- Chapters on:
+  * Variables and Data Types
+  * Control Flow (if, loops)
+  * Functions
+  * Working with Files
+  
+Make it beginner-friendly with practical examples.
